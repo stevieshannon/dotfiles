@@ -60,3 +60,5 @@ _remove_bin_and_obj_dirs() {
 alias rm_bin=_remove_bin_and_obj_dirs
 
 alias guid=uuidgen
+
+alias p=pnpm
