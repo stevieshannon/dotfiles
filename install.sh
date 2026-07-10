@@ -29,6 +29,12 @@ if [ -f "$HOME/.p10k.zsh" ]; then
 fi
 cp .p10k.zsh "$HOME/.p10k.zsh"
 
+## ensure custom scripts are executable
+
+if [ -d "custom/scripts" ]; then
+  find custom/scripts -type f -name "*.sh" -exec chmod +x {} \;
+fi
+
 ## install plugins
 
 update_or_clone() {

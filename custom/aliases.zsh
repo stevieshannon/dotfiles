@@ -59,4 +59,6 @@ _remove_bin_and_obj_dirs() {
 }
 alias rm_bin=_remove_bin_and_obj_dirs
 
+alias pullall='$PHRISK_DOTFILES/custom/scripts/git-pull-latest-all.sh'
+
 alias guid=uuidgen
