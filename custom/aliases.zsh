@@ -1,6 +1,7 @@
 # SHORTCUTS
 
 alias src='cd ~/Source'
+alias tm='cd ~/Source/Totalmobile'
 alias dt='cd ~/Desktop'
 alias dl='cd ~/Downloads'
 
